@@ -13,7 +13,8 @@
     var n = 1 + Math.floor(Math.random() * COUNT);
     return "https://www.youtube.com/watch?list=" + LIST + "&index=" + n;
   }
-  var url = randomHit();
+  var RICKROLL_CHANCE = 0.07;   // 7% of scans: never gonna give you up
+  var url = Math.random() < RICKROLL_CHANCE ? "https://www.youtube.com/watch?v=dQw4w9WgXcQ" : randomHit();
   location.replace(url);   // go immediately, no extra tap
 </script>
 <style>
